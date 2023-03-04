@@ -10,7 +10,9 @@ With flexibility and open coding possibilities, the offline sync using staging S
 
 ### Applications of WebbyCMS ###
 
-1) Coca-Cola Marketing - Personalize Can
-2) MNC Offline Survey
-3) In-Store customer tablets
+1) [Coca-Cola Marketing](coca-cola-marketing-campaigns) - Personalize Can
+2) MNC [Offline Survey](offline-survey-app)
+3) In-Store [customer tablets](tablet-sql-sync)
+
+More to updates
 
